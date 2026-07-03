@@ -1,0 +1,10 @@
+.env
+*.pem
+__pycache__/
+*.pyc
+node_modules/
+dist/
+eval/dataset.jsonl
+eval/results.json
+.venv/
+.env.example
